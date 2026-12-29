@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.Склад</Subsystem>
+		<Subsystem>Subsystem.Поверка</Subsystem>
+		<Subsystem>Subsystem.Заточка</Subsystem>
+		<Subsystem>d3bcb25d-0513-48b4-a06b-b263b1006eff</Subsystem>
+		<Subsystem>Subsystem.Отчёты</Subsystem>
+	</SubsystemsOrder>
+</CommandInterface>
