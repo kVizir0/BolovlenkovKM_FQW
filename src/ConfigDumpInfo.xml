@@ -165,7 +165,7 @@
 		<Metadata name="Document.ЗаявкаНаПоверку.ObjectModule" id="c7ae123c-06ae-40dd-9029-a1bb7232217f.0" configVersion="b04bb0370ea261498bf26ff15e75430300000000"/>
 		<Metadata name="Document.ЗаявкаНаПоверку.Template.Печать" id="aa452626-ebcc-40d0-a614-b6e51838fa82" configVersion="2928aa7da8612943a624bc07d84b42c500000000"/>
 		<Metadata name="Document.ЗаявкаНаПоверку.Template.Печать.Template" id="aa452626-ebcc-40d0-a614-b6e51838fa82.0" configVersion="a7fdd9a7d45c6a40b31ab19db33297a900000000"/>
-		<Metadata name="Document.ПоступлениеИнструмента" id="52cc0b58-feab-43e2-b911-ed9e1cf2f457" configVersion="33a9873bd3857848b7ec9f025365ea4800000000">
+		<Metadata name="Document.ПоступлениеИнструмента" id="52cc0b58-feab-43e2-b911-ed9e1cf2f457" configVersion="5365727b7ce74d49ba4753058ec8554f00000000">
 			<Metadata name="Document.ПоступлениеИнструмента.TabularSection.Инструмент.Attribute.Количество" id="0d76536c-a3ba-424c-92fa-41ba9b36060c"/>
 			<Metadata name="Document.ПоступлениеИнструмента.Attribute.Комментарий" id="0eb7482e-1174-4b5f-803b-85835e0e2505"/>
 			<Metadata name="Document.ПоступлениеИнструмента.TabularSection.Инструмент.Attribute.Номенклатура" id="2a5a02ff-0cee-4297-8b03-78e258ad0dd9"/>
@@ -177,7 +177,7 @@
 		</Metadata>
 		<Metadata name="Document.ПоступлениеИнструмента.Form.ФормаДокумента" id="d35ca731-bdc8-4236-b3b5-97605f04bd07" configVersion="7c8558463e2d314cb2dac3d583d3b8f800000000"/>
 		<Metadata name="Document.ПоступлениеИнструмента.Form.ФормаДокумента.Form" id="d35ca731-bdc8-4236-b3b5-97605f04bd07.0" configVersion="a253e4df362a7d4aacf8d16a570fd52400000000"/>
-		<Metadata name="Document.ПоступлениеИнструмента.ObjectModule" id="52cc0b58-feab-43e2-b911-ed9e1cf2f457.0" configVersion="3b6482c1bccb55458d77a128f06e378300000000"/>
+		<Metadata name="Document.ПоступлениеИнструмента.ObjectModule" id="52cc0b58-feab-43e2-b911-ed9e1cf2f457.0" configVersion="bd9d610610dcac4c8f359123060c963700000000"/>
 		<Metadata name="Enum.ВидыКонтрагентов" id="9bc9a803-b0cc-4955-add4-eab20db0f85c" configVersion="98045855e6cd434190a2bb12022dd0c700000000">
 			<Metadata name="Enum.ВидыКонтрагентов.EnumValue.Подрядчик" id="422ea822-b0b9-49fb-b9e0-cdb39249ad52"/>
 			<Metadata name="Enum.ВидыКонтрагентов.EnumValue.Поставщик" id="4c4f9df6-87f0-447b-b606-31be0b1dcb2a"/>
@@ -199,13 +199,13 @@
 			<Metadata name="Enum.СтатусыСИ.EnumValue.НаСкладе" id="b379c506-3a1d-43a6-9891-c909c4250364"/>
 			<Metadata name="Enum.СтатусыСИ.EnumValue.НаПоверке" id="bb7ce771-1855-4faa-9c6a-69393cf1e561"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ГрафикПоверок" id="60cdf2f4-0ee4-432b-aa3a-5ed52d6cb4a5" configVersion="d7f213e346718347881925af2106022d00000000">
+		<Metadata name="InformationRegister.ГрафикПоверок" id="60cdf2f4-0ee4-432b-aa3a-5ed52d6cb4a5" configVersion="747b9d320f3e824597de0a29eb09eff900000000">
 			<Metadata name="InformationRegister.ГрафикПоверок.Resource.ДатаСледующейПоверки" id="852ab0da-4627-4551-ad9b-86afefaa819d"/>
 			<Metadata name="InformationRegister.ГрафикПоверок.Resource.ДатаПоследнейПоверки" id="ada6fe33-ca32-45b5-9214-b27c69ee49c1"/>
 			<Metadata name="InformationRegister.ГрафикПоверок.Resource.НомерСвидетельства" id="c9563f12-cd95-41a0-85f5-a4a0f491fd0b"/>
 			<Metadata name="InformationRegister.ГрафикПоверок.Dimension.ЭкземплярСИ" id="dff848f7-d146-493d-89bb-ea1d5a9f72c7"/>
 		</Metadata>
-		<Metadata name="InformationRegister.СостояниеСИ" id="0c28c301-146f-4865-9038-2546d46e52ae" configVersion="5075a2487486b8428ca54e5c5c99e7d500000000">
+		<Metadata name="InformationRegister.СостояниеСИ" id="0c28c301-146f-4865-9038-2546d46e52ae" configVersion="5a4b57faf09cd443887720ed4742173700000000">
 			<Metadata name="InformationRegister.СостояниеСИ.Resource.ДатаИзменения" id="32f4e352-e752-43bf-84d4-d5825f4a90a0"/>
 			<Metadata name="InformationRegister.СостояниеСИ.Resource.Причина" id="5a3450c6-13f0-4ade-b384-7c5a8e1c4c36"/>
 			<Metadata name="InformationRegister.СостояниеСИ.Dimension.ЭкземплярСИ" id="b611aaf9-244a-4bc8-9158-3e11245c80d3"/>
@@ -251,11 +251,11 @@
 		<Metadata name="Subsystem.Заточка" id="e65c53ce-a6f5-4a99-9d7d-1f45b6027e7c" configVersion="bbc76a17e3f27844ab0f2c7c33d349b700000000"/>
 		<Metadata name="Subsystem.Заточка.Subsystem.Документы" id="2f58ebd1-b034-4ad0-94a3-2da4239cdc5e" configVersion="1531e37b6184104a92e53cfb4ff1d9e000000000"/>
 		<Metadata name="Subsystem.Заточка.Subsystem.Документы.CommandInterface" id="2f58ebd1-b034-4ad0-94a3-2da4239cdc5e.1" configVersion="ecc3c8237e9d744ead03b02a820baa5200000000"/>
-		<Metadata name="Subsystem.Отчёты" id="21b6fdfd-f003-40ca-a9d0-6f8c3c6bc285" configVersion="2964d138d323ee4b9184aabbc4c8194f00000000"/>
+		<Metadata name="Subsystem.Отчёты" id="21b6fdfd-f003-40ca-a9d0-6f8c3c6bc285" configVersion="7bdbf1db35b8304b8bf2ae2fb554618800000000"/>
 		<Metadata name="Subsystem.Отчёты.Subsystem.Остатки" id="346081ad-66ce-4783-b7d0-cce170a5eb8e" configVersion="24094f60c731974c9da670a4c6db0b6800000000"/>
 		<Metadata name="Subsystem.Отчёты.Subsystem.Поверка" id="ffebf128-c50e-48bd-a594-cf20d4016093" configVersion="23ddef9880efa94ea6ac30cde0892a8200000000"/>
 		<Metadata name="Subsystem.Отчёты.Subsystem.Рабочие" id="0722c996-1b08-43b9-b0ef-013955609b50" configVersion="e16eeded21b46f488041cab1152a864d00000000"/>
-		<Metadata name="Subsystem.Отчёты.Subsystem.Состояние" id="86eeb3e0-d917-4a20-ac04-6a8ba822ed17" configVersion="28d89b190733b747b929597a00624df700000000"/>
+		<Metadata name="Subsystem.Отчёты.Subsystem.Состояние" id="86eeb3e0-d917-4a20-ac04-6a8ba822ed17" configVersion="e32ffceba640904ebd3d1b8f1205cad900000000"/>
 		<Metadata name="Subsystem.Поверка" id="b755988a-13d7-4229-b3b0-846fc31ec7db" configVersion="470053869dc70447bd3bab5eb974e99a00000000"/>
 		<Metadata name="Subsystem.Поверка.Subsystem.Документы" id="a8caaf9e-57b3-479f-922a-b882bb235838" configVersion="7d29674425967048ba7cfb705725df2200000000"/>
 		<Metadata name="Subsystem.Поверка.Subsystem.Документы.CommandInterface" id="a8caaf9e-57b3-479f-922a-b882bb235838.1" configVersion="cefd6779a895b0418dacbb4ea49d6f8900000000"/>
